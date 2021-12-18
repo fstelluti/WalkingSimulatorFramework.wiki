@@ -8,5 +8,5 @@ Specific options for this script:
 * Rotate back anim speed - How fast the item should rotate when moving away from the camera (back to original position)
 * Movement anim speed - How fast item should move to/from position in from of the camera
 
-**Reminder**: Any item that uses these scripts must add the Input Action Map Data - See:###  [Interactable Base](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/InteractableBase----Common-settings)
+**Reminder**: Any item that uses these scripts must add the Input Action Map Data - See: [Interactable Base](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/InteractableBase----Common-settings)
 
