@@ -1,0 +1,1 @@
+Use this script for any items that should be examined with full animations. Specifically, animations to move it in front of the player and back to the original position. 
