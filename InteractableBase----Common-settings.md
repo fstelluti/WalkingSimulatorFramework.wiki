@@ -2,7 +2,7 @@ Every game object with an interactable item script will contain these options, a
 
 ![image](https://user-images.githubusercontent.com/10926088/146654308-5126a0b3-5d53-4a2a-bbcd-12a2ae4fc2f4.png)
 
-* Is Interactable: Enables/Disabled any interaction with the item
+* Is Interactable - Enables/Disabled any interaction with the item
 * Item Interact Event - Used to set events when interacting with the item:
 
 ![image](https://user-images.githubusercontent.com/10926088/146654353-71955035-1ec2-4ea3-a4aa-4bc4c1583ea6.png)
