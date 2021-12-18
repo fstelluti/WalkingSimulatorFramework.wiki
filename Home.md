@@ -38,9 +38,19 @@ Welcome to the Walking Simulator Framework wiki!
 
 - [Interactable Item overview](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/Interactable-Item-overview)
 - [Interactable Base](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/InteractableBase----Common-settings)
+- [ExaminableItemBase](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/ExaminableItem-Base)
+- [OpenableBase](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/OpenableBase)
 
 ## Inventory settings
 
 - [Inventory settings](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/Inventory-Settings)
 - [Equipment settings](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/Equipment-Settings)
 
+## Item types
+
+- [SimpleUseItem](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/SimpleUseItem)
+- [AnimatedExaminableItem](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/AnimatedExaminableItem)
+- [QuickExaminableItem](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/QuickExaminableItem)
+- [SlideableOpenItem](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/SlideableOpenItem)
+- [RotateableOpenItem](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/RotateableOpenItem)
+- [Linked openable item](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/Linked--Item-setup)
