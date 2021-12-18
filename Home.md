@@ -30,11 +30,15 @@ Welcome to the Walking Simulator Framework wiki!
 
 ## First person controller setup
 
-- [Configuration for the First Person Controller (FP controller)]()
+- [Configuration for the First Person Controller (FP controller)](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/First-Person-Controller)
 
 ***
 
 ##  Interactable Item settings
 
 - 
+
+## Inventory settings
+
+- [Inventory settings] (https://github.com/fstelluti/WalkingSimulatorFramework/wiki/Inventory-Settings)
 
