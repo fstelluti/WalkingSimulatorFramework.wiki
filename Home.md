@@ -36,9 +36,11 @@ Welcome to the Walking Simulator Framework wiki!
 
 ##  Interactable Item settings
 
-- 
+- [Interactable Item overview](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/Interactable-Item-overview)
+- [Interactable Base](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/InteractableBase----Common-settings)
 
 ## Inventory settings
 
-- [Inventory settings] (https://github.com/fstelluti/WalkingSimulatorFramework/wiki/Inventory-Settings)
+- [Inventory settings](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/Inventory-Settings)
+- [Equipment settings](https://github.com/fstelluti/WalkingSimulatorFramework/wiki/Equipment-Settings)
 
