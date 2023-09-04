@@ -3,7 +3,7 @@ Welcome to the Walking Simulator Framework wiki!
 # Unity Package setup method
 
 * Create a new project and install the Universal RP and Input System packages (from the Package Manager)
-* In Edit -> Project Settings -> Player, change **Active Input Handling** to: Input System Package (New) and API compatibility level to .NET 4.x 
+* In Edit -> Project Settings -> Player, change **Active Input Handling** to: Input System Package (New) and API compatibility level to .NET 4.x (currently just .NET framework)
 * Install both the **Naughty Attribute**s and **SmartData** Unity Packages (see links in Credits)
 * TextMesh Pro might also prompt to import some assets (this is required)
 * Delete the default scene camera
