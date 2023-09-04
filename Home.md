@@ -21,7 +21,7 @@ Welcome to the Walking Simulator Framework wiki!
 
 * The Universal Render Pipeline is used to add item highlights. 
 * Create a URP asset in the project: **Create -> Rendering -> Universal Render Pipeline -> Pipeline asset (forward renderer)**
-  * If using a new URP project, go directly to **Edit > Project Settings... > Graphics**, select the pipeline asset, then select **Add Renderer feature -> Renderer Objects**. Otherwise, try to create another URP asset and see if adding a Renderer Objects feature works. 
+  * If using a new URP project, go directly to **Edit > Project Settings... > Graphics**, select the pipeline asset, then skip to the last step (adding the Renderer Objects feature). Otherwise, try to create another URP asset and see if adding a Renderer Objects feature works. 
 * Add this asset in: **Edit > Project Settings... > Graphics**
 * If materials are pink then the shaders may need to be upgraded. Go to: **Edit > Render Pipeline > Universal Render Pipeline** and select either **Upgrade Project Materials to URP Materials or Upgrade Selected Materials to URP Materials**.
 * [More details here](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.1/manual/InstallURPIntoAProject.html)
